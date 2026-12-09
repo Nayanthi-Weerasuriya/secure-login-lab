@@ -1,18 +1,10 @@
-\# Secure Login Lab
-
-
+Secure Login Lab
 
 A Django authentication lab with authenticator-based MFA and failed-login rate limiting. The app runs in a Debian VM in VirtualBox. I used Burp Suite on Windows to inspect the browser traffic over a host-only network.
 
-
-
-\## What I verified
-
-
+What I verified
 
 | Test | Observed result |
-
-|---|---|
 
 | Sign in with the correct password | Burp captured `302 Found` with `Location: /accounts/2fa/authenticate/`. |
 
@@ -20,17 +12,13 @@ A Django authentication lab with authenticator-based MFA and failed-login rate l
 
 | Sign in with a valid authenticator code | The private dashboard opened. |
 
-
-
-\## Dashboard
-
+Dashboard
 
 
 !\[Private dashboard after sign-in](evidence/03-private-dashboard.png)
 
 
-
-\## Run the lab
+Run the lab
 
 
 
